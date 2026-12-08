@@ -1,0 +1,57 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 10,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "B": {
+      "wins": 10,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "C": {
+      "wins": 10,
+      "beats": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  "winner": "A",
+  "reasons": {
+    "A": "The dog image plus character compliment is warm, original, and instantly smile-inducing.",
+    "B": "The pigeon gossip is witty and original, though slightly less warm than A.",
+    "C": "The grumpy-cat compliment is charming and warm, but a touch more elaborate than A."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
